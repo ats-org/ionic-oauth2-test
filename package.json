@@ -5,9 +5,9 @@
   "homepage": "https://ionicframework.com/",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "start-local": "sudo ng serve --host=track.local.axespointgps.com --port 443 --ssl=true --sslCert=/USERS/$USER/ssl/ats/localwildcard/localwildcard.crt --sslKey=/USERS/$USER/ssl/ats/localwildcard/localwildcard.key",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "start-local": "node init && sudo ng serve --host=track.local.axespointgps.com --port 443 --ssl=true --sslCert=/USERS/$USER/ssl/ats/localwildcard/localwildcard.crt --sslKey=/USERS/$USER/ssl/ats/localwildcard/localwildcard.key",
+    "build": "node init && ng build",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e"
